@@ -12,5 +12,5 @@ Seven Mambers in my team
 4. Raghav Sharma
 5. Sachin Gangwar
 6. Mitlesh Pal
-7. Shivam Gangwar
-8.
+7. Yogesh Kumar Verma
+8. 
